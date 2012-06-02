@@ -3,7 +3,7 @@ Tank has a built in system that handles the creation of standardized directory s
 This App hooks up the file system creation API methods in the Tank Platform with Shotgun. This makes folder creation an easy task; just select a collection of Shots or assets and click the Create Folders action. 
 
 # How it works
-The Launch Folder App allows you to jump from Shotgun into the File System. You can register it for Shotgun entity types such as Shots, Assets and Sequences. Once activated, it will appear on the Action menu:
+Simply select one or more Tasks, Shots or other entities (depending on the configuration). Now select create folders from the action menu. Once the process has completed, you will get a report of how many folders were created.
 
 <center>
 ![Shotgun](images/create_folders_1.png) 
@@ -12,15 +12,12 @@ The Launch Folder App allows you to jump from Shotgun into the File System. You 
 ![Shotgun](images/create_folders_2.png) 
 </center>
 
-
-You can select a single or multiple entries in Shotgun and when you click the menu action a standard file browser will be launched (Explorer on Windows, Finder on Mac etc.)
-
 # Configuration
 
 The following parameters can be specified in the configuration for this app:
 
 * **entity_types** is the list of Shotgun entity types where this tank action should be visible on the Actions
-  menu. This is an optional parameter and will default to `entity_types: [Sequence,Shot,Asset]`. 
+  menu. This is an optional parameter and will default to `entity_types: [Sequence,Shot,Asset,Task]`. 
 
 * **deny_permissions** is an optional parameter which lets you limit the visibility of this app. If you for
   example put in `[Artist]` as the value for this parameter, any user belonging to the shotgun permissions 
