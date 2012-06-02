@@ -6,8 +6,12 @@ This App hooks up the file system creation API methods in the Tank Platform with
 The Launch Folder App allows you to jump from Shotgun into the File System. You can register it for Shotgun entity types such as Shots, Assets and Sequences. Once activated, it will appear on the Action menu:
 
 <center>
-![Shotgun](images/show_in_fs.png) 
+![Shotgun](images/create_folders_1.png) 
 </center>
+<center>
+![Shotgun](images/create_folders_2.png) 
+</center>
+
 
 You can select a single or multiple entries in Shotgun and when you click the menu action a standard file browser will be launched (Explorer on Windows, Finder on Mac etc.)
 
