@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.7
+**2018-Jul-31**
+
+Minor fix to how paths are logged to the console on Windows.
+
+*Details:*
+
+We now escape Windows path backslashes in a specific case that caused leading underscores in folders created to not present properly to the user in Shotgun after folder creation. This did not cause any problems other than what was presented to the user upon completion, so functionally the app is the same as before.
+
 # v0.1.6
 **2017-Sep-22**
 
